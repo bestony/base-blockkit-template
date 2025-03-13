@@ -47,13 +47,7 @@ basekit.addField({
         light: 'https://lf3-static.bytednsdoc.com/obj/eden-cn/eqgeh7upeubqnulog/chatbot.svg',
       },
       properties: [
-        {
-          key: 'id',
-          isGroupByKey: true,
-          type: FieldType.Text,
-          title: 'id',
-          hidden: true,
-        },
+       
         {
           key: 'usd',
           type: FieldType.Number,
@@ -61,14 +55,6 @@ basekit.addField({
           primary: true,
           extra: {
             formatter: NumberFormatter.DIGITAL_ROUNDED_2,
-          }
-        },
-        {
-          key: 'rate',
-          type: FieldType.Number,
-          title: t('rate'),
-          extra: {
-            formatter: NumberFormatter.DIGITAL_ROUNDED_4,
           }
         },
       ],
